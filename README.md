@@ -1,106 +1,168 @@
-# 👋 Halo, semuanya!
 
-Perkenalkan, nama saya **I Putu Gede Surya Pratama**.
-
-Saya merupakan mahasiswa **Teknologi Informasi di Universitas Udayana** yang memiliki ketertarikan pada dunia **Web Development, Software Development, UI/UX Design, dan Information Systems**.
-
-Saya senang mempelajari teknologi baru, membangun aplikasi, serta mengembangkan solusi berbasis teknologi yang dapat membantu menyelesaikan permasalahan di dunia nyata.
-
----
-
-## 🚀 About Me
-
-* 🎓 Mahasiswa **Teknologi Informasi – Universitas Udayana**
-* 💻 Fokus pada **Web Development & Software Development**
-* 🌐 Berpengalaman membangun aplikasi berbasis **Next.js & React**
-* 🎨 Tertarik dengan **UI/UX Design & Graphic Design**
-* 🗄️ Memahami penggunaan MySQL, Prisma ORM, Laravel, dan database management
-* 📚 Sedang terus meningkatkan kemampuan **Programming & English**
-* ⚽ Di luar coding, saya suka **membaca, dan mendengarkan musik**
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Programming & Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,nextjs,tailwind,nodejs" />
-</p>
-
-### 🗄️ Database & Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,prisma,mongodb,supabase" />
-</p>
-
-### 🎨 Design & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,postman,docker" />
-</p>
-
----
-
-## 📈 GitHub Statistics
+<h1 align="center">Hi, I'm I Putu Gede Surya Pratama 👋</h1>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=2205551032-Surya&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=2205551032-Surya&layout=compact&theme=algolia"/>
+  <strong>Information Technology Graduate | Software Developer | Web Developer</strong>
 </p>
-
----
-
-## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=2205551032-Surya&theme=algolia" />
+  Building functional, intuitive, and meaningful digital solutions.
 </p>
 
----
-
-## 📚 Currently Learning
-
-Saat ini saya sedang terus mengembangkan kemampuan dalam:
-
-* ⚛️ React & Next.js
-* 🟦 TypeScript
-* 🎨 UI/UX Design
-* 🗄️ Database & Backend Development
-* ☁️ Deployment & Cloud Computing
-* 🧪 Software Testing
-* 🇬🇧 English Communication
-* 🧠 Problem Solving
-
----
-
-## 🎯 My Goals
-
-> **"Keep learning, keep building, and keep improving."**
-
-Saya ingin terus berkembang menjadi seorang **Software Developer** yang mampu membangun aplikasi yang tidak hanya berjalan dengan baik, tetapi juga memiliki desain yang menarik, mudah digunakan, dan mampu memberikan solusi nyata bagi pengguna.
-
----
-
-## 📫 Let's Connect
-
-Jika kamu tertarik untuk berdiskusi, berkolaborasi, atau sekadar berkenalan, jangan ragu untuk menghubungi saya.
-
-<p align="left">
-  <a href="https://l.instagram.com/?u=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fi-putu-gede-surya-pratama-99abb2277%2F%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAad6vHh8cqrhVBWeXxMsegaZXDuz4m19cyotOKkPGvtS0gwkCOVrC86nbbqRWw_aem__1Kv_2sMqICqNdExOiPQiQ&e=AUCJyYGK3UBgNkDjhssfROyIg-bUj_cHDLgIpdSkjw6zYV2ss7qX5kitGZx6V3xiKPNg3QIDE-Anrklc0PgVmzmIkbDrZWSyLtmwTd6B64Gc3WNGzSV4JTwMRWxC-XjxAD2INxg">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/i-putu-gede-surya-pratama-99abb2277/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://2205551032-surya.github.io/Portfolio/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAafh0qeN57f2ebd3tH7TC7N9VrYP52mtzgy3C46l7ki2MqdIuoiuxjPjU9MVmA_aem_ciaSIkFhicHe4cZY7NEFzQ">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
+  <a href="https://2205551032-surya.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
 ---
 
+## About Me
+
+I am an Information Technology graduate from Udayana University, 
+Indonesia, with a strong interest in software development, 
+web technologies, information systems, and UI/UX design.
+
+I enjoy building applications that combine functionality, 
+clean design, and practical solutions to real-world problems.
+
+My interests span both frontend and backend development, 
+database management, and the development of efficient 
+and user-friendly information systems.
+
+- 🎓 Information Technology Graduate — Udayana University
+- 💻 Interested in Full-Stack Web & Software Development
+- 🌐 Building modern web applications and information systems
+- 🎨 Passionate about UI/UX and digital design
+- 📚 Committed to continuous learning and professional growth
+- 🤝 Open to collaboration and professional opportunities
+
+---
+
+## Tech Stack
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python" />
+</p>
+
+### Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+</p>
+
+### Backend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,laravel,prisma" />
+</p>
+
+### Database & Cloud
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" />
+</p>
+
+### Design & Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma,ps,git,github,vscode,postman,docker" />
+</p>
+
+---
+
+## Professional Interests
+
+- Full-Stack Web Development
+- Software Engineering
+- Information Systems Development
+- Database Design & Management
+- UI/UX Design
+- Data Processing & Automation
+- Artificial Intelligence & Emerging Technologies
+
+---
+
+## Currently Exploring
+
+I am continuously expanding my knowledge and practical 
+skills in the following areas:
+
+- Scalable web application architecture
+- Modern frontend and backend technologies
+- RESTful API development
+- Software testing and code quality
+- Cloud computing and application deployment
+- Data processing and workflow automation
+- Technical communication in English
+
+---
+
+## GitHub Statistics
+
 <p align="center">
-  <b>Thanks for visiting my profile! 👋</b>
+  <img 
+    height="170em"
+    src="https://github-readme-stats-eight-theta.vercel.app/api?username=2205551032-Surya&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true"
+  />
+  <img 
+    height="170em"
+    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=2205551032-Surya&layout=compact&theme=github_dark&hide_border=true"
+  />
+</p>
+
+---
+
+## GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=2205551032-Surya&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+## Development Philosophy
+
+> "Keep learning, keep building, and keep improving."
+
+I believe that great software is not only about writing code, 
+but also about understanding problems, creating intuitive 
+experiences, and delivering meaningful solutions.
+
+My goal is to develop reliable, maintainable, and 
+user-centered digital products while continuously 
+growing as a software developer.
+
+---
+
+## Let's Connect
+
+I am open to professional opportunities, collaborative 
+projects, and discussions about technology and software 
+development.
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/i-putu-gede-surya-pratama-99abb2277/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://2205551032-surya.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=2205551032-Surya&style=flat&color=0A66C2&label=Profile+Views" />
 </p>
 
 <p align="center">
-  <i>Feel free to explore my repositories 🚀</i>
+  <strong>Thank you for visiting my profile.</strong>
+  <br />
+  <sub>Always learning. Always building. Always improving.</sub>
 </p>
